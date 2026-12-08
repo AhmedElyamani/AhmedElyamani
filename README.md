@@ -22,16 +22,6 @@ HTML5 Game Developer (Contract), New Platforms team · Remote · [More on my por
 <sub><a href="https://ahmedelyamani.com/#softgames">Project page</a></sub>
 </td>
 </tr>
-<tr>
-<td colspan="2">
-<sub><b>Platforms</b></sub><br>
-<img src="images/softgames-platforms.png" alt="CrazyGames, GameSnacks, YouTube Playables, Samsung Instant Plays, Xiaomi App Center, Arkadium" width="72%"><br>
-<sub>CrazyGames · GameSnacks · YouTube Playables · Samsung Instant Plays · Xiaomi App Center · Arkadium</sub><br><br>
-<sub><b>Games from the catalogue</b></sub><br>
-<img src="images/softgames-games.png" alt="Hexa Stack, Solitaire Home Story, Bubble Shooter Pro, Solitaire Farm Seasons, Solitaire TriPeaks, Puzzle Blocks Classic, Jewels Blitz, 2020 Connect, Bike Racing 3, Forest Match 2, Fish Story 3, Fish Story 2, Jewels Blitz 6, Bubble Shooter HD, Bubble Shooter Temple Jewels, Spider Solitaire Blue" width="100%"><br>
-<sub>Hexa Stack · Solitaire Home Story · Bubble Shooter Pro · Solitaire Farm Seasons · Solitaire TriPeaks · Puzzle Blocks Classic · Jewels Blitz · 2020 Connect · Bike Racing 3 · Forest Match 2 · Fish Story 3 · Fish Story 2 · Jewels Blitz 6 · Bubble Shooter HD · Bubble Shooter Temple Jewels · Spider Solitaire Blue</sub>
-</td>
-</tr>
 </table>
 
 ## Dubit Ltd · Mar 2022 – Oct 2025
