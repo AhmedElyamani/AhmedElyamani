@@ -127,10 +127,10 @@ Freelance: maths games for children on timestables.com, fractionsweb.com and mat
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://ahmedelyamani.com/#dopa"><img src="images/dopa.jpg" alt="Dopa Deppz" width="100%"></a><br>
-<b>Dopa Deppz</b> · <sub>HTML5 · CueBall Games, my own studio</sub><br>
-<sub>Sports and arcade game with four mini-games, licensed to web game portals.</sub><br>
-<sub><a href="https://ahmedelyamani.com/#dopa">Project page</a></sub>
+<a href="https://ahmedelyamani.com/#collectgift"><img src="images/collectgift.jpg" alt="Collect the Gift" width="100%"></a><br>
+<b>Collect the Gift</b> · <sub>HTML5 · GameMaker · CueBall Games, my own studio</sub><br>
+<sub>Christmas physics puzzle: cut ropes and fire slingshots to help Santa.</sub><br>
+<sub><a href="https://ahmedelyamani.com/#collectgift">Project page</a></sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://ahmedelyamani.com/#magnetic"><img src="images/magnetic.jpg" alt="Magnetic Ball" width="100%"></a><br>
