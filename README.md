@@ -8,7 +8,25 @@ I'm a game developer with 5 years of professional experience, building Roblox ex
 
 **Tools I use:** TypeScript · JavaScript · Luau · Roblox Studio · PixiJS · Phaser · Node.js · Unity (C#)
 
-## Studio work
+## SOFTGAMES · Oct 2025 – Oct 2026
+
+HTML5 Game Developer (Contract), New Platforms team · Remote · [More on my portfolio](https://ahmedelyamani.com/#era-softgames)
+
+<table>
+<tr>
+<td width="50%" valign="top"><a href="https://ahmedelyamani.com/#softgames"><img src="images/softgames.jpg" alt="Porting the SOFTGAMES catalogue to new platforms" width="100%"></a></td>
+<td width="50%" valign="top">
+<b>Porting the SOFTGAMES catalogue to new platforms</b><br><sub>HTML5 · TypeScript, PixiJS</sub><br><br>
+<sub>On the New Platforms team, I brought a large share of the existing catalogue (match-3, solitaire, puzzle and bubble-shooter games such as Jewels Blitz and Solitaire TriPeaks) to CrazyGames, YouTube Playables, GameSnacks, Samsung, Xiaomi and other platforms.</sub><br><br>
+<sub>I integrated each platform's SDK (ads, analytics, accounts, leaderboards, payments), adapted every game to its requirements and contributed to the shared platform wrapper. The code bases ranged from legacy obfuscated single-file sources to modern TypeScript + PixiJS projects.</sub><br><br>
+<sub><a href="https://ahmedelyamani.com/#softgames">Project page</a></sub>
+</td>
+</tr>
+</table>
+
+## Dubit Ltd · Mar 2022 – Oct 2025
+
+Game Developer · Remote · [More on my portfolio](https://ahmedelyamani.com/#era-dubit)
 
 <table>
 <tr>
@@ -55,9 +73,9 @@ I'm a game developer with 5 years of professional experience, building Roblox ex
 </tr>
 </table>
 
-## Educational maths games for BVK Productions
+## BVK Productions · Mar 2017 – Jan 2022
 
-Freelance, 2017–2022: maths games for children on timestables.com, fractionsweb.com and mathdiploma.com, translated into 20+ languages and played by hundreds of thousands of children.
+Freelance: maths games for children on timestables.com, fractionsweb.com and mathdiploma.com, translated into 20+ languages and played by hundreds of thousands of children · [More on my portfolio](https://ahmedelyamani.com/#era-bvk)
 
 <table>
 <tr>
